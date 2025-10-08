@@ -1,0 +1,110 @@
+
+/* Envuelve todo el footer y aplica fondo, padding y fuente general */
+.footer-wrapper {
+  background-color: #111;          /* Fondo negro oscuro */
+  padding: 40px 20px 20px;         /* Espacio interno arriba, laterales y abajo */
+  font-family: Arial, sans-serif;  /* Fuente general */
+  color: #fff;                     /* Texto blanco por defecto */
+}
+
+/* Footer centrado con ancho máximo */
+.footer {
+  max-width: 1200px;               /* Limita el ancho total del footer */
+  margin: 0 auto;                  /* Centrado horizontal */
+}
+
+
+/* Contenedor de las secciones (zona cero, contacto, redes) */
+.footer-container {
+  display: flex;                   /* Usa Flexbox */
+  flex-wrap: wrap;                /* Permite que las secciones bajen en móviles */
+  justify-content: space-between; /* Espacio entre cada sección */
+}
+
+/* Estilo de cada sección interna */
+.footer-section {
+  flex: 1 1 250px;                 /* Ocupa mínimo 250px y se adapta */
+  margin: 10px 20px;              /* Separación entre secciones */
+}
+
+
+
+/* Títulos de las secciones ("Zona Cero", "Contacto", etc.) */
+.footer-section h4 {
+  font-size: 18px;                /* Tamaño del título */
+  margin-bottom: 15px;           /* Espacio inferior */
+  border-bottom: 2px solid #ff3b3f; /* Línea decorativa roja */
+  padding-bottom: 8px;
+  color: #fff;                   /* Color blanco */
+}
+
+/* Párrafos o contenido dentro de las secciones */
+.footer-section p {
+  line-height: 1.6;              /* Altura entre líneas */
+  margin: 0 0 8px 0;             /* Espacio entre párrafos */
+  color: #fff;                   /* Texto blanco */
+}
+
+
+
+.footer-bottom {
+  text-align: center;            /* Centrado */
+  margin-top: 30px;              /* Espacio superior */
+  border-top: 1px solid #444;    /* Línea gris superior */
+  padding-top: 15px;             /* Espacio dentro */
+  font-size: 13px;               /* Letra pequeña */
+  color: #ccc;                   /* Color gris claro */
+}
+
+
+
+
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;      /* Cambia a columna en pantallas pequeñas */
+    align-items: center;         /* Centra contenido */
+  }
+
+  .footer-section {
+    margin: 20px 0;              /* Más espacio entre secciones */
+  }
+}
+
+
+/* Contenedor de los íconos en fila */
+.social-icons {
+  display: flex;                 /* En fila */
+  gap: 20px;                     /* Espacio entre íconos */
+  align-items: center;
+  margin-top: 10px;
+}
+
+/* Estilo general de los íconos */
+.social-icons i {
+  font-size: 24px;               /* Tamaño del ícono */
+  cursor: pointer;               /* Manito al pasar */
+  transition: transform 0.3s, color 0.3s ease; /* Transición suave */
+}
+
+/* Colores personalizados para cada red social */
+.bi-facebook {
+  color: #1877f2;                /* Azul de Facebook */
+}
+
+.bi-instagram {
+  color: #e1306c;                /* Rosa de Instagram */
+}
+
+.bi-twitter {
+  color: #1da1f2;                /* Azul de Twitter */
+}
+
+.bi-whatsapp {
+  color: #25d366;                /* Verde de WhatsApp */
+}
+
+/* Efecto al pasar el mouse: agranda y brilla */
+.social-icons i:hover {
+  transform: scale(1.2);         /* Aumenta tamaño */
+  filter: brightness(1.3);       /* Más brillo */
+}

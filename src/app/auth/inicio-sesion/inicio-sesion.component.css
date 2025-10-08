@@ -1,0 +1,91 @@
+.fondo-contacto {
+  background: #121212 url('/contacto.png') no-repeat center center/cover;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.form {
+  background-color: #171717;
+  padding: 2.5em;
+  border-radius: 25px;
+  width: 420px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+#heading {
+  text-align: center;
+  color: white;
+  font-size: 1.6em;
+}
+
+.field {
+  display: flex;
+  align-items: center;
+  gap: 0.7em;
+  border-radius: 25px;
+  padding: 0.8em;
+  background-color: #2a2a2a;
+  box-shadow: inset 2px 5px 10px rgba(5, 5, 5, 0.8);
+}
+
+.input-icon {
+  font-size: 1.4em;
+  color: white;
+}
+
+.input-field {
+  background: none;
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 1em;
+  color: #d3d3d3;
+}
+
+.password-field {
+  position: relative;
+}
+
+.toggle-password {
+  position: absolute;
+  right: 0.8em;
+  background: none;
+  border: none;
+  color: #d3d3d3;
+  cursor: pointer;
+  font-size: 1.2em;
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.btn {
+  display: flex;
+  justify-content: center;
+  gap: 0.7em;
+  margin-top: 1em;
+}
+
+.button1, .button2, .button3 {
+  padding: 0.6em 2em;
+  border-radius: 6px;
+  border: none;
+  background-color: #252525;
+  color: white;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.button1:hover, .button2:hover {
+  background-color: black;
+}
+
+.button3:hover {
+  background-color: red;
+}

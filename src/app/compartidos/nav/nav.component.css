@@ -1,0 +1,152 @@
+/* ---------- LOGO ---------- */
+/* Estilo para el logo de la barra de navegación */
+
+.navbar-logo {
+  height: 40px;
+  width: auto;
+  transition: transform 0.3s ease;
+  animation: fadeDown 0.6s ease-in-out;
+  animation-fill-mode: both;
+  animation-delay: 0.1s;
+  margin-right: 20px; /* Espacio entre logo y elementos */
+}
+
+.navbar-logo:hover {
+  transform: scale(1.05);
+}
+
+/* ---------- ENLACES DEL NAVBAR PRINCIPAL ---------- */
+.navbar-nav.ms-auto .nav-link {
+  color: #ffffff !important;
+  margin: 0 10px;
+  font-weight: 500;
+  position: relative;
+  transition: color 0.3s ease;
+  animation: fadeDown 0.6s ease-in-out;
+  animation-fill-mode: both;
+}
+
+/* Línea blanca al hacer hover */
+.navbar-nav.ms-auto .nav-link::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  background-color: #ffffff;
+  left: 0;
+  bottom: -4px;
+  transition: width 0.3s ease;
+}
+
+.navbar-nav.ms-auto .nav-link:hover::after {
+  width: 100%;
+}
+
+.navbar-nav.ms-auto .nav-link.active {
+  color: #ffffff !important;
+}
+
+/* Animaciones escalonadas para los enlaces */
+.navbar-nav.ms-auto .nav-item:nth-child(1) .nav-link {
+  animation-delay: 0.2s;
+}
+.navbar-nav.ms-auto .nav-item:nth-child(2) .nav-link {
+  animation-delay: 0.3s;
+}
+.navbar-nav.ms-auto .nav-item:nth-child(3) .nav-link {
+  animation-delay: 0.4s;
+}
+.navbar-nav.ms-auto .nav-item:nth-child(4) .nav-link {
+  animation-delay: 0.5s;
+}
+
+/* ---------- ÍCONOS (Carrito, Favoritos, Modo Oscuro) ---------- */
+.navbar-nav.ms-3 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-left: 20px !important; /* Ajuste de espaciado izquierdo */
+}
+
+.navbar-nav.ms-3 .nav-link {
+  animation: fadeDown 0.6s ease-in-out;
+  animation-fill-mode: both;
+}
+
+.navbar-nav.ms-3 .nav-item:nth-child(1) .nav-link {
+  animation-delay: 0.6s;
+}
+.navbar-nav.ms-3 .nav-item:nth-child(2) .nav-link {
+  animation-delay: 0.7s;
+}
+
+/* Estilos para íconos */
+.navbar-nav.ms-3 .nav-link i {
+  font-size: 22px;
+  color: white;
+  transition: color 0.3s ease, transform 0.3s ease;
+  position: relative;
+}
+
+.navbar-nav.ms-3 .nav-link:hover i {
+  color: #ffc107;
+  transform: scale(1.2);
+}
+
+/* Badge (cantidad del carrito) */
+.badge.bg-danger {
+  position: absolute;
+  top: -6px;
+  right: -10px;
+  font-size: 0.65rem;
+  padding: 2px 6px;
+  border-radius: 50%;
+}
+
+/* Botón de modo oscuro */
+.navbar-nav.ms-3 .btn-outline-light {
+  animation: fadeDown 0.6s ease-in-out;
+  animation-fill-mode: both;
+  animation-delay: 0.8s;
+}
+
+/* ---------- ANIMACIÓN DE ENTRADA ---------- */
+@keyframes fadeDown {
+  0% {
+    opacity: 0;
+    transform: translateY(-15px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 991.98px) {
+  .navbar-nav.ms-auto .nav-link {
+    margin: 5px 0;
+  }
+
+  .navbar-nav.ms-3 {
+    margin-left: 0 !important;
+    margin-top: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .navbar-nav.ms-3 .btn-outline-light {
+    margin-top: 10px;
+  }
+}
+
+/* ---------- FORZAR ALINEACIÓN A LA IZQUIERDA ---------- */
+.navbar-nav.ms-auto {
+  margin-left: 0 !important;
+  margin-right: auto !important;
+}
+
+/* ---------- AJUSTE ESTÉTICO DE ALINEACIÓN IZQUIERDA ---------- */
+.navbar .container-fluid {
+  padding-left: 30px; /* Espacio desde el borde izquierdo del navbar */
+}

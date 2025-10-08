@@ -1,0 +1,44 @@
+<!-- Título principal de la sección de productos -->
+<h1>Productos</h1>
+
+<!-- Contenedor de las tarjetas de productos -->
+<div class="card-container">
+
+  <!-- Verifica que 'Productos' exista y tenga elementos antes de renderizar -->
+  <ng-container *ngIf="Productos && Productos.length">
+    
+    <!-- Itera sobre el arreglo de productos -->
+    <ng-container *ngFor="let producto of Productos">
+      
+      <!-- Solo muestra productos disponibles (producto.disponibilidad === true) -->
+      <div *ngIf="producto.disponibilidad" class="card">
+        
+        <!-- Imagen del producto, enlazada dinámicamente -->
+        <img [src]="producto.imagen" alt="{{ producto.nombre }}" class="product-image">
+        
+        <!-- Nombre del producto -->
+        <h2>{{ producto.nombre }}</h2>
+
+        <!-- Descripción del producto -->
+        <p>{{ producto.descripcion }}</p>
+
+        <!-- Precio del producto formateado como moneda -->
+        <p>Precio: {{ producto.precio | currency }} </p>
+
+        <!-- Botón para agregar al carrito -->
+        <button type="button" class="btn btn-outline-primary" (click)="agregar(producto)">
+          Agregar al carrito
+        </button>
+
+        <!-- Botón para agregar a favoritos -->
+        <button type="button" class="btn btn-outline-danger" (click)="agregarAFav(producto)">
+          Agregar a favoritos
+        </button>
+
+        <!-- Sugerencia: podrías añadir algún tipo de feedback visual tras agregar -->
+      </div>
+
+    </ng-container>
+    
+  </ng-container>
+</div>
